@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modelos IA Gratuitos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="app">
+    <header>
+      <h1>Modelos IA Gratuitos</h1>
+      <nav class="tabs" role="tablist" aria-label="Secciones">
+        <button class="tab-btn active" data-tab="opencode" role="tab" aria-selected="true" aria-controls="tab-opencode">
+          <span class="tab-icon" aria-hidden="true">🧩</span>
+          <span class="tab-label">Proveedores OpenCode</span>
+          <span class="tab-badge" id="provider-count">0</span>
+        </button>
+        <button class="tab-btn" data-tab="models" role="tab" aria-selected="false" aria-controls="tab-models">
+          <span class="tab-icon" aria-hidden="true">📋</span>
+          <span class="tab-label">Todos los Modelos</span>
+          <span class="tab-badge" id="model-count">0</span>
+        </button>
+      </nav>
+      <div class="search-bar">
+        <input type="text" id="search" placeholder="Buscar proveedor, modelo, API key..." aria-label="Buscar">
+        <span class="count" id="count" aria-live="polite"></span>
+      </div>
+    </header>
+
+    <nav id="categories" class="categories" aria-label="Categorías de modelos"></nav>
+
+    <section id="tab-opencode" class="tab-content active" role="tabpanel" aria-label="Proveedores OpenCode"></section>
+
+    <section id="tab-models" class="tab-content" role="tabpanel" aria-label="Todos los Modelos">
+      <div id="results"></div>
+    </section>
+
+    <footer>
+      <span>Datos actualizados · <span id="footer-count"></span></span>
+    </footer>
+  </main>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
